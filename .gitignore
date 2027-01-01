@@ -44,3 +44,4 @@ outputs/predictions/*
 !outputs/predictions/.gitkeep
 outputs/graphs/*
 !outputs/graphs/.gitkeep
+!outputs/graphs/avenue_*.png
