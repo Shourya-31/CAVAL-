@@ -1,0 +1,1048 @@
+{
+  "dataset": "CUHK Avenue",
+  "dataset_root": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue",
+  "ground_truth_root": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\annotations\\avenue_ground_truth",
+  "training_video_count": 16,
+  "testing_video_count": 21,
+  "ground_truth_video_count": 21,
+  "all_testing_annotations_frame_aligned": true,
+  "spatial_annotation_format": "MATLAB volLabel cell array of uint8 pixel masks",
+  "videos": [
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\01.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1364,
+      "decoded_frames": 1364,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\02.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1511,
+      "decoded_frames": 1511,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\03.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1487,
+      "decoded_frames": 1487,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\04.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1511,
+      "decoded_frames": 1511,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\05.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 815,
+      "decoded_frames": 815,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\06.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1511,
+      "decoded_frames": 1511,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\07.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1099,
+      "decoded_frames": 1099,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\08.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1017,
+      "decoded_frames": 1017,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\09.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1391,
+      "decoded_frames": 1391,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\10.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1223,
+      "decoded_frames": 1223,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\11.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 781,
+      "decoded_frames": 781,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\12.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 145,
+      "decoded_frames": 145,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\13.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 366,
+      "decoded_frames": 366,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\14.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 510,
+      "decoded_frames": 510,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\15.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 353,
+      "decoded_frames": 353,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\training_videos\\16.avi",
+      "split": "training_normal_only",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 244,
+      "decoded_frames": 244,
+      "annotation_frames": null,
+      "annotation_shape": null,
+      "anomalous_frames": null
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\01.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1439,
+      "decoded_frames": 1439,
+      "annotation_frames": 1439,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 408
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\02.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1211,
+      "decoded_frames": 1211,
+      "annotation_frames": 1211,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 89
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\03.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 923,
+      "decoded_frames": 923,
+      "annotation_frames": 923,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 87
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\04.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 947,
+      "decoded_frames": 947,
+      "annotation_frames": 947,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 93
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\05.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1007,
+      "decoded_frames": 1007,
+      "annotation_frames": 1007,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 318
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\06.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1283,
+      "decoded_frames": 1283,
+      "annotation_frames": 1283,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 429
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\07.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 605,
+      "decoded_frames": 605,
+      "annotation_frames": 605,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 123
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\08.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 36,
+      "decoded_frames": 36,
+      "annotation_frames": 36,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 36
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\09.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1175,
+      "decoded_frames": 1175,
+      "annotation_frames": 1175,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 289
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\10.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 841,
+      "decoded_frames": 841,
+      "annotation_frames": 841,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 133
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\11.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 472,
+      "decoded_frames": 472,
+      "annotation_frames": 472,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 144
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\12.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1271,
+      "decoded_frames": 1271,
+      "annotation_frames": 1271,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 190
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\13.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 549,
+      "decoded_frames": 549,
+      "annotation_frames": 549,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 75
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\14.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 507,
+      "decoded_frames": 507,
+      "annotation_frames": 507,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 74
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\15.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 1001,
+      "decoded_frames": 1001,
+      "annotation_frames": 1001,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 90
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\16.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 740,
+      "decoded_frames": 740,
+      "annotation_frames": 740,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 109
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\17.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 426,
+      "decoded_frames": 426,
+      "annotation_frames": 426,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 384
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\18.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 294,
+      "decoded_frames": 294,
+      "annotation_frames": 294,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 294
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\19.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 248,
+      "decoded_frames": 248,
+      "annotation_frames": 248,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 140
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\20.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 273,
+      "decoded_frames": 273,
+      "annotation_frames": 273,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 154
+    },
+    {
+      "path": "C:\\Users\\OMEN\\.copilot\\chats\\cb06986f-4228-4350-a2e7-9ed84b413007\\CAVAL\\data\\raw\\avenue\\testing_videos\\21.avi",
+      "split": "held_out_test",
+      "fps": 25.0,
+      "width": 640,
+      "height": 360,
+      "reported_frames": 76,
+      "decoded_frames": 76,
+      "annotation_frames": 76,
+      "annotation_shape": [
+        360,
+        640
+      ],
+      "anomalous_frames": 53
+    }
+  ],
+  "official_source": {
+    "dataset_page": "https://www.cse.cuhk.edu.hk/~leojia/projects/detectabnormal/dataset.html",
+    "dataset_archive_url": "https://www.cse.cuhk.edu.hk/~leojia/projects/detectabnormal/Avenue_Dataset.zip",
+    "ground_truth_archive_url": "https://www.cse.cuhk.edu.hk/~leojia/projects/detectabnormal/ground_truth_demo.zip",
+    "dataset_archive_bytes": 813227845,
+    "dataset_archive_sha256": "fc9cb8432a11ca79c18aa180c72524011411b69d3b0ff27c8816e41c0de61531",
+    "ground_truth_archive_bytes": 931269,
+    "ground_truth_archive_sha256": "60fec1728ec8f73a58aad3aeb5729d70a805a47e0b8eb4bf91ab67ef06386d77"
+  },
+  "mat_archive_metadata": [
+    {
+      "member": "Avenue Dataset/testing_vol/vol20.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            273
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol04.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            947
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol06.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1283
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol21.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            76
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol19.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            248
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol16.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            740
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol02.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1211
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol01.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1439
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol07.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            605
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol10.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            841
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol03.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            923
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol05.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1007
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol17.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            426
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol18.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            294
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol15.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1001
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol13.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            549
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol14.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            507
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol08.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            36
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol09.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1175
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol12.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1271
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/testing_vol/vol11.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            472
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol04.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1511
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol06.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1511
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol16.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            244
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol02.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1511
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol01.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1364
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol07.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1099
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol10.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1223
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol03.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1487
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol05.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            815
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol15.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            353
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol13.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            366
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol14.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            510
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol08.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1017
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol09.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            1391
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol12.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            145
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    },
+    {
+      "member": "Avenue Dataset/training_vol/vol11.mat",
+      "variables": [
+        {
+          "name": "vol",
+          "shape": [
+            120,
+            160,
+            781
+          ],
+          "mat_type": "uint8"
+        }
+      ]
+    }
+  ]
+}
