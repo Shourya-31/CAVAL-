@@ -1,0 +1,20 @@
+# Install a platform-appropriate PyTorch/torchvision build first:
+#   Linux/WSL GPU (CUDA 12.6, aligned with the inspected DisMo README):
+#     pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+#   CPU-only:
+#     pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu
+torch>=2.7,<2.8
+torchvision>=0.22,<0.23
+numpy>=1.26,<3
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+scikit-learn>=1.4,<2
+PyYAML>=6.0,<7
+tqdm>=4.66,<5
+opencv-python>=4.9,<5
+
+# Optional, only needed to load DisMo through torch.hub:
+# einops==0.8.1
+# jaxtyping==0.3.2
+# transformers==4.54.1
+# diffusers==0.34.0

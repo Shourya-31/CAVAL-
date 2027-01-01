@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and tooling
+.venv/
+venv/
+env/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Datasets, model weights, and caches
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/annotations/*
+!data/annotations/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+.cache/
+
+# Generated media and transient outputs; retain tracked result metadata/plots.
+outputs/videos/*
+!outputs/videos/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# Generated experimental outputs (do not publish synthetic results)
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/graphs/*
+!outputs/graphs/.gitkeep
