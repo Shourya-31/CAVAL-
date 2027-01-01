@@ -12,6 +12,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from sklearn.metrics import precision_recall_curve, roc_curve
 
 
 def plot_anomaly_scores(
@@ -51,7 +52,11 @@ def plot_training_history(csv_path: str | Path, output_path: str | Path) -> Path
     figure, axis = plt.subplots(figsize=(8, 4))
     axis.plot(epochs, train, label="training")
     axis.plot(epochs, valid, label="validation")
-    axis.set(xlabel="Epoch", ylabel="BCE loss", title="CAVAL training history")
+    axis.set(
+        xlabel="Epoch",
+        ylabel="Objective loss",
+        title="CAVAL training and validation objective",
+    )
     axis.grid(alpha=0.25)
     axis.legend()
     figure.tight_layout()
@@ -84,6 +89,53 @@ def plot_ablation_table(
     figure.savefig(destination, dpi=150)
     plt.close(figure)
     return destination
+
+
+def plot_roc_pr_curves(
+    labels: np.ndarray,
+    scores: np.ndarray,
+    roc_path: str | Path,
+    precision_recall_path: str | Path,
+) -> tuple[Path, Path]:
+    """Save frame ROC and precision-recall curves when both classes are present."""
+    y_true = np.asarray(labels, dtype=np.int64)
+    y_score = np.asarray(scores, dtype=np.float64)
+    if y_true.shape != y_score.shape or y_true.ndim != 1 or not len(y_true):
+        raise ValueError("ROC/PR inputs must be matching non-empty vectors")
+    if len(np.unique(y_true)) != 2:
+        raise ValueError("ROC/PR curves require both normal and anomalous frames")
+    roc_destination = Path(roc_path)
+    pr_destination = Path(precision_recall_path)
+    roc_destination.parent.mkdir(parents=True, exist_ok=True)
+    pr_destination.parent.mkdir(parents=True, exist_ok=True)
+
+    false_positive, true_positive, _ = roc_curve(y_true, y_score)
+    figure, axis = plt.subplots(figsize=(6, 5))
+    axis.plot(false_positive, true_positive, color="#1769aa", label="CAVAL Avenue")
+    axis.plot([0, 1], [0, 1], color="#777777", linestyle="--", label="chance")
+    axis.set(xlabel="False positive rate", ylabel="True positive rate", title="Avenue frame ROC")
+    axis.grid(alpha=0.25)
+    axis.legend(loc="lower right")
+    figure.tight_layout()
+    figure.savefig(roc_destination, dpi=150)
+    plt.close(figure)
+
+    precision, recall, _ = precision_recall_curve(y_true, y_score)
+    figure, axis = plt.subplots(figsize=(6, 5))
+    axis.plot(recall, precision, color="#c62828", label="CAVAL Avenue")
+    axis.set(
+        xlabel="Recall",
+        ylabel="Precision",
+        xlim=(0, 1),
+        ylim=(0, 1),
+        title="Avenue frame precision-recall",
+    )
+    axis.grid(alpha=0.25)
+    axis.legend(loc="lower left")
+    figure.tight_layout()
+    figure.savefig(pr_destination, dpi=150)
+    plt.close(figure)
+    return roc_destination, pr_destination
 
 
 def render_annotated_video(

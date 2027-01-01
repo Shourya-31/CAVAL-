@@ -117,10 +117,11 @@ does not accept the standard PyTorch Windows wheel tags.
 
 ## Dataset preparation
 
-No dataset is downloaded. UCSD Ped2, CUHK Avenue, ShanghaiTech, or a custom
-video set can be supplied by the user after checking each dataset's terms.
-Put videos below `data/raw/` and configure `data.video_dir` in
-`configs/default.yaml`.
+The generic supervised pipeline does not download datasets. UCSD Ped2,
+ShanghaiTech, or a custom video set can be supplied by the user after checking
+each dataset's terms. CUHK Avenue recovery and its normal-only experiment are
+documented separately below. Put generic videos below `data/raw/` and
+configure `data.video_dir` in `configs/default.yaml`.
 
 ### Frame-wise CSV annotations
 
@@ -164,6 +165,93 @@ into fabricated frame labels.
 The trainer splits **videos**, using `seed`, `data.test_fraction`, and
 `training.validation_fraction`. A leakage-free train/validation/test split
 requires at least three separately annotated videos.
+
+### CUHK Avenue normal-only experiment
+
+The Avenue archive is available from the official [CUHK Avenue dataset
+page](https://www.cse.cuhk.edu.hk/~leojia/projects/detectabnormal/dataset.html).
+Do not use third-party mirrors. To recover archives on Windows, follow that
+page's current download links and save the files separately before validation:
+
+```powershell
+New-Item -ItemType Directory -Force F:\cuhk_avenue\official_recovery
+curl.exe --fail --location --retry 5 --retry-all-errors --continue-at - `
+  --output F:\cuhk_avenue\official_recovery\Avenue_Dataset.zip.part `
+  https://www.cse.cuhk.edu.hk/~leojia/projects/detectabnormal/Avenue_Dataset.zip
+if ($LASTEXITCODE -ne 0) { throw "Avenue dataset download failed" }
+Rename-Item F:\cuhk_avenue\official_recovery\Avenue_Dataset.zip.part Avenue_Dataset.zip
+curl.exe --fail --location --retry 5 --retry-all-errors --continue-at - `
+  --output F:\cuhk_avenue\official_recovery\ground_truth_demo.zip.part `
+  https://www.cse.cuhk.edu.hk/~leojia/projects/detectabnormal/ground_truth_demo.zip
+if ($LASTEXITCODE -ne 0) { throw "Avenue labels download failed" }
+Rename-Item F:\cuhk_avenue\official_recovery\ground_truth_demo.zip.part ground_truth_demo.zip
+```
+
+Run preparation from the project root. It validates both ZIP central
+directories and CRCs before extraction, refuses to overwrite existing data,
+decodes every video, reads each `volLabel` MAT cell array, and checks all frame
+alignments:
+
+```powershell
+.\.venv\Scripts\python.exe prepare_avenue.py `
+  --dataset-archive F:\cuhk_avenue\official_recovery\Avenue_Dataset.zip `
+  --ground-truth-archive F:\cuhk_avenue\official_recovery\ground_truth_demo.zip
+```
+
+The dataset and ground-truth paths are configurable under `avenue` in
+`configs/default.yaml`. For this benchmark, training splits only the 16
+normal `training_videos` into training and validation **by video**. Test videos
+and masks are excluded from model selection and all gradient updates. Since
+the training split has no abnormal frame labels, the Avenue path uses a
+normal-only next-frame feature forecasting objective (Smooth L1 over scene,
+Farneback motion, and object-summary features); it does not expand video labels
+into frame labels.
+
+```powershell
+.\.venv\Scripts\python.exe train_avenue.py --config configs/default.yaml
+.\.venv\Scripts\python.exe evaluate_avenue.py `
+  --config configs/default.yaml `
+  --checkpoint checkpoints\avenue\<run-name>\best.pt
+```
+
+Training atomically updates a `last.pt` checkpoint each epoch and writes the
+best validation checkpoint, optimizer state, training history, GPU-memory
+measurements, and report. Resume a stopped run from its last committed epoch
+with a larger total epoch count:
+
+```powershell
+.\.venv\Scripts\python.exe train_avenue.py `
+  --config configs/default.yaml `
+  --resume checkpoints\avenue\<run-name>\last.pt `
+  --epochs 15
+```
+
+Evaluation reads annotations only after loading the
+trained checkpoint and calibrates scores from held-out normal training
+videos. It produces temporal ROC-AUC/AP and official Avenue spatial
+mask-IoU accuracies at thresholds 0.2–0.8. Spatial predictions are unions of
+foreground proposal boxes on anomalous frames; they are not pixel-level model
+outputs. Seven branch configurations are inference-time masks on the shared
+full-model checkpoint, not separately trained ablations.
+
+Reports, predictions, graphs, and annotated test video are written under
+`outputs/`; generated datasets, caches, and checkpoints remain excluded by
+`.gitignore`. Do not interpret smoke tests, untrained inference, or any run
+without a completed Avenue training report as benchmark results.
+
+The recorded local run used seed 17, CUDA on an RTX 4060 Laptop GPU, and 10
+epochs. It selected epoch 10 (validation forecasting loss 0.003515) from 12
+normal training clips and 4 normal validation clips. Evaluation used all 21
+held-out clips (15,324 frames, 3,712 positive frames). Full CAVAL measured
+frame ROC-AUC 0.6496 and AP 0.4077; at the validation-calibrated 0.99 score
+quantile its precision was 1.000, recall 0.0202, and F1 0.0396. Temporal-event
+F1 at that threshold was 0.0. The best inference ablation by frame ROC-AUC was
+scene+motion (0.6728 AUC, 0.5004 AP), but its recall was 0.0032. These are
+single-seed results from this implementation, not state-of-the-art claims.
+The full-model official spatial score was 0.6452 at IoU > 0.5; interpret it
+with care because this metric averages thresholded IoU across every frame,
+including empty-mask frames. Exact results, including all IoU thresholds and
+per-video measurements, are in the generated reports and CSV files.
 
 ## Training
 
@@ -276,15 +364,14 @@ are not anomaly predictions or research results.
 
 ## Experimental results and current limitations
 
-There are no supplied datasets, frame labels, pretrained checkpoints, or
-trained CAVAL weights in this repository. Consequently no research metrics,
-ablation scores, or SOTA comparisons are included until the user provides
-labelled data and runs training/evaluation. The included code supports those
-runs, but this project does not imply they have happened.
+CUHK Avenue is user-provided and is not redistributed in this repository.
+Dataset audit, training, and evaluation reports under
+`outputs/reports/avenue_*.md` record only validated dataset properties and
+actual completed runs. No fabricated SOTA comparison is reported.
 
 Known limitations:
 
-- The default foreground proposal backend is not a semantic object detector.
+- The Avenue default foreground proposal backend is not a semantic object detector.
 - The visual CNN is a compact trainable baseline, not pretrained ImageNet or
   DINOv2 features.
 - DisMo inference requires optional dependencies and licensed pretrained

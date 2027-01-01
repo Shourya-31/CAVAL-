@@ -19,13 +19,14 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
         config = yaml.safe_load(stream) or {}
     config["_project_root"] = str(PROJECT_ROOT)
     config["_config_path"] = str(config_path.resolve())
-    for section in ("data", "outputs", "training"):
+    for section in ("data", "outputs", "training", "avenue"):
         values = config.get(section, {})
         for key, value in list(values.items()):
             if value and (
                 key.endswith("_dir")
                 or key.endswith("_path")
                 or key.endswith("_checkpoint")
+                or key.endswith("_root")
             ):
                 resolved = Path(value)
                 if not resolved.is_absolute():
